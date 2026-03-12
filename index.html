@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clawwatcher — Monitor Your AI Agents</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="nav">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <span class="logo-icon">🐾</span>
+                <span class="logo-text">Clawwatcher</span>
+            </a>
+            <div class="nav-links">
+                <a href="#features">Features</a>
+                <a href="#pricing">Pricing</a>
+                <a href="#docs">Docs</a>
+                <a href="#" class="btn btn-secondary">Sign In</a>
+                <a href="#" class="btn btn-primary">Get Started</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <section class="hero">
+        <div class="hero-container">
+            <div class="hero-badge">
+                <span class="badge-dot"></span>
+                Now in Public Beta
+            </div>
+            <h1 class="hero-title">
+                Know what your AI agents<br>
+                <span class="gradient-text">are actually doing</span>
+            </h1>
+            <p class="hero-subtitle">
+                Real-time monitoring, audit trails, and budget protection for autonomous AI systems. 
+                Track every tool invocation, file access, and API call.
+            </p>
+            <div class="hero-cta">
+                <a href="#" class="btn btn-large btn-primary">Start Monitoring Free</a>
+                <a href="#" class="btn btn-large btn-ghost">View Demo</a>
+            </div>
+            <div class="hero-stats">
+                <div class="stat">
+                    <div class="stat-value">2M+</div>
+                    <div class="stat-label">Actions Logged</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-value">99.9%</div>
+                    <div class="stat-label">Uptime</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-value">&lt;50ms</div>
+                    <div class="stat-label">Latency</div>
+                </div>
+            </div>
+        </div>
+        <div class="hero-visual">
+            <div class="terminal">
+                <div class="terminal-header">
+                    <div class="terminal-dot red"></div>
+                    <div class="terminal-dot yellow"></div>
+                    <div class="terminal-dot green"></div>
+                    <span class="terminal-title">clawwatcher logs</span>
+                </div>
+                <div class="terminal-body">
+                    <div class="log-entry">
+                        <span class="timestamp">14:32:01</span>
+                        <span class="level level-info">INFO</span>
+                        <span class="message">Agent <b>spec</b> invoked tool: <b>exec</b></span>
+                    </div>
+                    <div class="log-entry">
+                        <span class="timestamp">14:32:01</span>
+                        <span class="level level-info">INFO</span>
+                        <span class="message">Command: curl -fsSL api.clawwatcher.com...</span>
+                    </div>
+                    <div class="log-entry">
+                        <span class="timestamp">14:32:03</span>
+                        <span class="level level-success">SUCCESS</span>
+                        <span class="message">SDK installed successfully</span>
+                    </div>
+                    <div class="log-entry">
+                        <span class="timestamp">14:32:04</span>
+                        <span class="level level-info">INFO</span>
+                        <span class="message">Agent <b>spec</b> invoked tool: <b>process.poll</b></span>
+                    </div>
+                    <div class="log-entry">
+                        <span class="timestamp">14:32:05</span>
+                        <span class="level level-warn">WARN</span>
+                        <span class="message">High memory usage detected: 847MB</span>
+                    </div>
+                    <div class="log-entry">
+                        <span class="timestamp">14:32:08</span>
+                        <span class="level level-info">INFO</span>
+                        <span class="message">Agent <b>spec</b> invoked tool: <b>read</b></span>
+                    </div>
+                    <div class="log-entry highlight">
+                        <span class="timestamp">14:32:09</span>
+                        <span class="level level-success">SUCCESS</span>
+                        <span class="message">File read: SKILL.md (2.4KB)</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features -->
+    <section class="features" id="features">
+        <div class="container">
+            <div class="section-header">
+                <h2>Everything you need to trust your agents</h2>
+                <p>Complete visibility into autonomous AI operations</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">📊</div>
+                    <h3>Real-Time Monitoring</h3>
+                    <p>Watch every tool invocation, file access, and API call as it happens. Live stream of agent activity with millisecond precision.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🔍</div>
+                    <h3>Audit Trails</h3>
+                    <p>Immutable logs of every action. Search, filter, and export complete histories for compliance and debugging.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">💰</div>
+                    <h3>Budget Protection</h3>
+                    <p>Set daily and monthly spending limits. Get instant alerts when agents approach thresholds. Auto-pause on overruns.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🔔</div>
+                    <h3>Smart Alerts</h3>
+                    <p>Telegram, Slack, and WhatsApp notifications for critical events. Custom rules for what matters to you.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🔒</div>
+                    <h3>Security Scanning</h3>
+                    <p>Detect suspicious patterns, unauthorized file access, and potential security risks automatically.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">⚡</div>
+                    <h3>One-Line Setup</h3>
+                    <p>Install with a single curl command. Works with OpenClaw, AutoGPT, and any OpenAI-compatible agent framework.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works -->
+    <section class="how-it-works">
+        <div class="container">
+            <div class="section-header">
+                <h2>Setup in 30 seconds</h2>
+                <p>No code changes required. Just install and go.</p>
+            </div>
+            <div class="steps">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <h3>Install the SDK</h3>
+                    <div class="code-block">
+                        <code>curl -fsSL api.clawwatcher.com/install | bash -s -- YOUR_API_KEY</code>
+                    </div>
+                </div>
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <h3>Connect Your Agents</h3>
+                    <p>The SDK automatically intercepts and logs all agent activity through a local proxy.</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <h3>Monitor Everything</h3>
+                    <p>View real-time logs, set budgets, and receive alerts from your dashboard.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing -->
+    <section class="pricing" id="pricing">
+        <div class="container">
+            <div class="section-header">
+                <h2>Simple, transparent pricing</h2>
+                <p>Start free, upgrade when you need more</p>
+            </div>
+            <div class="pricing-grid">
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <h3>Free</h3>
+                        <div class="price">$0<span>/mo</span></div>
+                    </div>
+                    <ul class="pricing-features">
+                        <li>1 agent</li>
+                        <li>1,000 actions/mo</li>
+                        <li>7-day log retention</li>
+                        <li>Basic monitoring</li>
+                        <li>Email support</li>
+                    </ul>
+                    <a href="#" class="btn btn-secondary btn-full">Get Started</a>
+                </div>
+                <div class="pricing-card popular">
+                    <div class="popular-badge">Most Popular</div>
+                    <div class="pricing-header">
+                        <h3>Pro</h3>
+                        <div class="price">$9<span>/mo</span></div>
+                    </div>
+                    <ul class="pricing-features">
+                        <li>Unlimited agents</li>
+                        <li>100,000 actions/mo</li>
+                        <li>90-day log retention</li>
+                        <li>Budget protection</li>
+                        <li>Telegram/Slack alerts</li>
+                        <li>Priority support</li>
+                    </ul>
+                    <a href="#" class="btn btn-primary btn-full">Start Free Trial</a>
+                </div>
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <h3>Enterprise</h3>
+                        <div class="price">Custom</div>
+                    </div>
+                    <ul class="pricing-features">
+                        <li>Unlimited everything</li>
+                        <li>Unlimited actions</li>
+                        <li>1-year log retention</li>
+                        <li>SSO & audit logs</li>
+                        <li>Custom integrations</li>
+                        <li>Dedicated support</li>
+                    </ul>
+                    <a href="#" class="btn btn-secondary btn-full">Contact Sales</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta">
+        <div class="container">
+            <h2>Start monitoring your agents today</h2>
+            <p>Free forever for individual developers. No credit card required.</p>
+            <a href="#" class="btn btn-large btn-primary">Create Free Account</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#" class="logo">
+                        <span class="logo-icon">🐾</span>
+                        <span class="logo-text">Clawwatcher</span>
+                    </a>
+                    <p>Monitor, audit, and protect your AI agents. Built for the agentic era.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Product</h4>
+                    <a href="#features">Features</a>
+                    <a href="#pricing">Pricing</a>
+                    <a href="#">Changelog</a>
+                    <a href="#">Roadmap</a>
+                </div>
+                <div class="footer-links">
+                    <h4>Developers</h4>
+                    <a href="#">Documentation</a>
+                    <a href="#">API Reference</a>
+                    <a href="#">SDK</a>
+                    <a href="#">GitHub</a>
+                </div>
+                <div class="footer-links">
+                    <h4>Company</h4>
+                    <a href="#">About</a>
+                    <a href="#">Blog</a>
+                    <a href="#">Contact</a>
+                    <a href="#">Status</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Clawwatcher. All rights reserved.</p>
+                <div class="footer-legal">
+                    <a href="#">Privacy</a>
+                    <a href="#">Terms</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
